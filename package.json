@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "build": "bun build src/index.tsx --compile --outfile naptha",
+    "dev": "bun run src/index.tsx"
+  },
+  "dependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/react": "^19.2.7",
+    "fs-extra": "^11.3.2",
+    "ink": "^6.5.1",
+    "ink-big-text": "^2.0.0",
+    "react": "^19.2.0",
+    "react-devtools-core": "^7.0.1"
+  }
+}
