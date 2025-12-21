@@ -16,7 +16,7 @@ export default function VolumeView({
   }[];
 }) {
   const { stdout } = useStdout();
-  const height = Math.round(stdout.rows * Sizes.FileView);
+  const height = Math.round(stdout.rows-1);
 
   return (
     <Box width="100%" height={height} flexDirection="column">
